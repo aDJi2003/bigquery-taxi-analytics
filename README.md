@@ -38,7 +38,7 @@ Berikut adalah temuan utama berdasarkan analisis data tahun 2019-2023:
 
 1.  **Clone Repositori**
     ```bash
-    git clone [https://github.com/aDJi2003/bigquery-taxi-analytics.git](https://github.com/aDJi2003/bigquery-taxi-analytics.git)
+    git clone https://github.com/aDJi2003/bigquery-taxi-analytics.git
     ```
 2.  **Persiapan Google Cloud**
     * Pastikan Anda memiliki akun Google Cloud Platform (GCP).
